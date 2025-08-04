@@ -1,0 +1,64 @@
+.table-seasons {
+	width: 80%;
+	margin: auto;
+	border: 1px solid #000000;
+	border-collapse: collapse;  
+}
+.table-seasons th {
+	border: 1px solid #000000;
+	padding: 10px 0px;
+}
+.table-seasons td {
+	font-weight: bold;
+    text-align: center; 
+    vertical-align: middle;
+	padding: 10px 0px;
+	border: 1px solid #000000;
+	font-size: 20px;
+}
+
+.table-seasons p{
+	font-weight: bold;
+}
+
+.table-seasons td:nth-child(1) { 
+	width:200px; 
+}
+
+.button-ok {
+	width: 80px;  
+	height: 80px;
+}
+
+.button-ok img{
+	height: 100%;
+    width: auto;
+}
+
+img {width: 200px; height: 150px;}
+
+.image-radio { display: none; }  
+.image-radio  + label { background: #FFFFFF no-repeat scroll 0 0; 
+	cursor: pointer; padding-left: 25px;
+}  
+.image-radio:checked  + label { background: url("src/tick.svg")no-repeat scroll 0 0; }  
+.radio-label {width: 80px; 
+	height: 80px;
+	display: inline-block;
+}
+.cont {display: flex; 
+    justify-content: center;
+    align-items: flex-end;
+	margin: auto;
+}
+
+
+@media (max-width: 800px) {
+	
+.table-seasons th {
+padding: 10px 0px;
+}
+
+.table-seasons td {
+	padding: 10px 0px;
+}}
